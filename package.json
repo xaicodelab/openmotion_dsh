@@ -1,0 +1,56 @@
+{
+  "name": "dsh-anavideo",
+  "version": "0.1.0",
+  "description": "AnaVideo (解视) — DSH plugin that parses/analyzes a local or online reference video to prepare materials for video recreation.",
+  "type": "module",
+  "main": "index.js",
+  "license": "Apache-2.0",
+  "author": "AnaVideo contributors",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh-plugin",
+    "anavideo",
+    "解视",
+    "video-analysis",
+    "motion-design"
+  ],
+  "files": [
+    "index.js",
+    "lib/",
+    "scripts/install.js",
+    "cordis.patch.yml",
+    "plugin.json",
+    "README.md",
+    "INSTALL.md",
+    "MANUAL.md",
+    "USAGE.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.1.0 <1.0.0"
+  },
+  "scripts": {
+    "postinstall": "node scripts/install.js",
+    "check": "node scripts/self-check.mjs"
+  },
+  "dsh": {
+    "name": "AnaVideo（解视）",
+    "category": "tools",
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/dsh-tools": "*",
+    "@deepseek-ai/schemastery": "*"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/dsh-tools": "*",
+    "@deepseek-ai/schemastery": "*"
+  }
+}

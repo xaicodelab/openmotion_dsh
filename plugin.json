@@ -1,0 +1,22 @@
+{
+  "id": "dsh-anavideo",
+  "name": "AnaVideo",
+  "displayName": "解视",
+  "version": "0.1.0",
+  "description": "AnaVideo（解视）：解析/分析参考视频（本地文件或在线链接），为视频复刻准备材料；本地视频不上传服务端。",
+  "author": "AnaVideo contributors",
+  "platform": "all",
+  "harnessVersion": ">=0.1.0",
+  "entry": "index.js",
+  "permissions": ["network", "storage", "process"],
+  "tags": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh-plugin",
+    "anavideo",
+    "解视",
+    "video",
+    "analysis"
+  ],
+  "category": "tools"
+}
